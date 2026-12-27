@@ -2,7 +2,7 @@
 
 AI-powered web application that analyzes resumes and provides ATS-style feedback, keyword matching, and improvement suggestions.
 
-🌐 **Live Demo:**
+🌐 **Live Demo:** https://cvforge-ai-s38g.onrender.com
 ---
 
 ## ✨ Features
@@ -23,7 +23,7 @@ AI-powered web application that analyzes resumes and provides ATS-style feedback
 * **Backend:** Node.js, Express
 * **Database:** MongoDB Atlas
 * **AI:** Google Gemini API
-* **Deployment:** Vercel (frontend), Render (backend)
+* **Deployment:** Render (frontend) & (backend)
 
 ---
 
