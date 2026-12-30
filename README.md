@@ -61,11 +61,11 @@ Create a `.env` file in **server**:
 MONGODB_URI=your_mongodb_connection
 JWT_SECRET=your_secret_key
 GEMINI_API_KEY=your_gemini_api_key
-GEMINI_MODEL=gemini-helium
+GEMINI_MODEL=gemini-3.5-flash-lite
 CLIENT_URL=http://localhost:5173
 ```
 
-`GEMINI_MODEL` is optional; it defaults to `gemini-helium`. Set it to a model available to your Gemini API key if needed.
+`GEMINI_MODEL` is optional; it defaults to `gemini-3.5-flash-lite`. Set it to a model available to your Gemini API key if needed.
 
 Create a `.env` file in **client**:
 
