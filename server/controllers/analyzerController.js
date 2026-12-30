@@ -51,7 +51,7 @@ const analyzeResume = async (req, res) => {
 
     const geminiApiKey =
       process.env.GEMINI_API_KEY;
-    const geminiModel = process.env.GEMINI_MODEL || "gemini-helium";
+    const geminiModel = process.env.GEMINI_MODEL || "gemini-3.5-flash-lite";
 
     if (!geminiApiKey) {
       return res.status(500).json({
